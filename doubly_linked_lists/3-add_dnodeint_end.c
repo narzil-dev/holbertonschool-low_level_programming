@@ -2,7 +2,7 @@
 #include "lists.h"
 
 /**
- * add_dnodeint_end - Ajoute un nœud à la fin d'une liste doublement chaînée
+ * add_dnodeint_end - Ajoute un nœud en fin de liste doublement chaînée
  * @head: Adresse du pointeur vers le premier nœud
  * @n: Entier à stocker dans le nouveau nœud
  *
@@ -37,3 +37,4 @@ dlistint_t *add_dnodeint_end(dlistint_t **head, const int n)
 
 	return (new_node);
 }
+  
